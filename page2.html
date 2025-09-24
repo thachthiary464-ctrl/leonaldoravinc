@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>for oun Moonie</title>
+    <style>
+        body {
+            background: #f0f8ff;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            text-align: center;
+            padding-top: 40px;
+        }
+        .website-name {
+            font-size: 3em;
+            color: #ff69b4;
+            animation: bounce 1.5s infinite alternate;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 8px #fff0f5;
+        }
+        @keyframes bounce {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.1) rotate(-3deg); }
+        }
+        .love-btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 20px 40px;
+            font-size: 1.5em;
+            background: #fffacd;
+            border: 3px dashed #ff69b4;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 4px 16px #ffe4e1;
+            transition: transform 0.2s;
+            position: relative;
+        }
+        .love-btn:hover {
+            transform: scale(1.1) rotate(-5deg);
+            background: #ffe4e1;
+        }
+        .sticker {
+            position: absolute;
+            top: -40px;
+            right: -40px;
+            width: 60px;
+            height: 60px;
+            background: url('https://em-content.zobj.net/source/microsoft-teams/363/sparkling-heart_1f496.png') no-repeat center/contain;
+            pointer-events: none;
+        }
+        #love-message {
+            margin-top: 30px;
+            font-size: 1.2em;
+            color: #ff69b4;
+            display: none;
+            animation: fadeIn 1s;
+            white-space: pre-line;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <h1 class="website-name">for oun Moonie</h1>
+    <button class="love-btn" onclick="showLove()">
+        Click on me for a surprise!
+        <span class="sticker"></span>
+    </button>
+    <div id="love-message"></div>
+    <script>
+        function showLove() {
+            const msg = "I love you Ounie\n".repeat(100);
+            const loveDiv = document.getElementById('love-message');
+            loveDiv.textContent = msg;
+            loveDiv.style.display = 'block';
+        }
+    </script>
+</body>
+</html>
